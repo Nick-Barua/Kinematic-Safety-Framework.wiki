@@ -29,4 +29,4 @@ This framework is the culmination of cross-disciplinary research published in *M
 > **Core Philosophy:** "Extrapolating the invisible through the deconvolution of the visible."
 
 ---
-*Maintained by **Dr. Nick Barua** |(https://orcid.org/0000-0003-4641-0112)*
+*Maintained by **Dr. Nick Barua** | [ORCID: 0000-0003-4641-0112](https://orcid.org/0000-0003-4641-0112)*
