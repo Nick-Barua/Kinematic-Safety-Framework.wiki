@@ -15,7 +15,7 @@ $$R(t) = \alpha \cdot U_s(t) + \beta \cdot L_c(t)$$
 ---
 
 ## 🛰️ Application in BVLOS UAV Flight
-In BVLOS (Beyond Visual Line of Sight) operations, the operator cannot physically see the aircraft. The RASA model replaces the human "gut feeling" with a quantified safety metric.
+In BVLOS (Beyond Visual Line of Sight) operations, the operator cannot physically see the aircraft. The RASA model replaces human intuition with a quantified safety metric.
 
 1.  **Autonomous Fail-Safe:** If $R(t)$ exceeds a pre-defined safety threshold (determined by ISO 26262 ASIL standards), the UAV automatically initiates a "Return to Home" or "Emergency Loiter" command.
 2.  **Latency Compensation:** If SATCOM latency $L_c$ increases due to atmospheric interference, the $\beta$ coefficient forces the system to increase its safety buffer zone, effectively "slowing down" the decision logic to maintain safety.
@@ -26,7 +26,7 @@ In BVLOS (Beyond Visual Line of Sight) operations, the operator cannot physicall
 
 ## 🚗 Application in Automotive Safety (AFODS)
 While originally designed for UAVs, this model is a core pillar of the **AFODS** architecture:
-* **Night/Rain Scenarios:** In heavy rain, $U_s(t)$ increases. The RASA engine detects this and triggers the **Ultrasonic** "Triple-Lock" early to compensate for reduced optical range.
+* **Environmental Adaptation:** In heavy rain, $U_s(t)$ increases. The RASA engine detects this and triggers the **Ultrasonic** "Triple-Lock" early to compensate for reduced optical range.
 * **Predictive Braking:** By calculating $R(t)$ in real-time, the vehicle can initiate proactive braking **0.3–0.8s** earlier than a standard reactive system, directly saving lives in "Invisible Pedestrian" cases.
 
 > **Research Impact:** This formula bridges the gap between theoretical "Functional Safety" and the unpredictable reality of field operations.
