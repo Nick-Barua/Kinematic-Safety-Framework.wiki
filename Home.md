@@ -19,7 +19,7 @@ The KSF is built on the principle of **High-Entropy Signal Reconstruction**. We 
 *Using SHAP (Explainable AI) and MFCC acoustic logs for legal-medical evidence at Shiga University of Medical Science.*
 
 #### 4. [[Dynamic Risk Modeling (RASA)]]
-*Mathematical derivation of $R(t) = \alpha \cdot U_s + \beta \cdot L_c$ and its application in BVLOS UAV flight.*
+*Mathematical derivation of $$R(t) = \alpha \cdot U_s(t) + \beta \cdot L_c(t)$$ and its application in BVLOS UAV flight.*
 
 ---
 
